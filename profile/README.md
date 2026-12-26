@@ -11,7 +11,7 @@
 
 **Independent verification for AI-written code.**
 
-Discover user journeys, generate and run tests, review changes, and inspect the evidence behind your next release.
+[QualityMax Cloud](https://docs.qualitymax.io/qualitymax-cloud/) is a hosted test automation platform for teams. Generate a Playwright test from a staging URL, review its assertions and run it in a managed sandbox. Connect Codex or Claude Code over MCP to investigate the same execution.
 
 [Website](https://qualitymax.io) · [Open QualityMax](https://app.qualitymax.io) · [Documentation](https://docs.qualitymax.io/) · [Standalone tools](https://docs.qualitymax.io/free-and-open-source/)
 
@@ -19,7 +19,8 @@ Discover user journeys, generate and run tests, review changes, and inspect the 
 
 | Your workflow | Get started |
 |---|---|
-| Use the platform to manage tests and inspect runs | [Web app quickstart](https://docs.qualitymax.io/quickstart-web-app/) |
+| Check whether a shop saved a discount | [Worked checkout example](https://qualitymax.io/blog/qualitymax-cloud-playwright) |
+| Manage tests and inspect runs in QualityMax Cloud | [Web app quickstart](https://docs.qualitymax.io/quickstart-web-app/) |
 | Connect your coding agent to hosted QualityMax | [MCP quickstart](https://docs.qualitymax.io/quickstart-mcp/) |
 | Work locally with standalone tools | [9lives](https://github.com/Quality-Max/9lives-runner) for Playwright execution and page checks, [qmax-code](https://github.com/Quality-Max/qmax-code), or [QA skills](https://github.com/Quality-Max/free-qa-skills) |
 
